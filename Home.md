@@ -1,14 +1,26 @@
-# Bem Vindo ao ServiceAppWeb wiki!
+# Bem Vindo ao Wiki ServiceAppWeb!
 
-## 1. O que é:
+## Tabela de Conteúdos
+1. [O que é](#1)
+2. [Objetivos](#2)
+3. [Descrição do Produto](#3)
+4. [Diagramas](#4)
+5. [Requisitos do Sistema](#5)
+6. [Login via Redes Sociais](#6)
+7. [Telas da Aplicação](#7)
+7. [Solução Tecnológica Escolhida](#8)
+7. [SEsperimente](#9)
+
+
+## 1. <a name="1">O que é</a>:
 Um dos grandes problemas encontrados na prestação de serviços autônomos é a dificuldade de se encontrar prestadores de serviços que atendam os mais diversos tipos de trabalho e mais difícil ainda, são profissionais de referência que tenhamos o mínimo de garantia na hora de contratá-los.
 Esta é a premissa que levou a desenvolver o ServiceApp Web, uma rede social que fornece uma lista de profissionais de diversas áreas, com um sistema de fácil contato, através de uma interface web para computadores e smartphones, trazendo comodidade e segurança tanto para o prestador de serviço quanto para o contratante, além de proporcionar a qualquer pessoa que tenha algum tipo de conhecimento técnico a possibilidade de oferecer melhor seus serviços sem nenhum custo inicialmente.
 
-## 2. Objetivo
+## 2. <a name="2">Objetivo</a>
 
 O objetivo do ServiceApp Web é centralizar os prestadores de serviço em uma única plataforma para facilitar tanto para quem busca profissionais de áreas especificas, como para quem tem algum conhecimento técnico e quer iniciar suas atividades como profissional autônomo.
 
-## 3. Descrição do Produto
+## 3. <a name="3">Descrição do Produto</a>
 
 O sistema ServiceApp Web disponibiliza uma aplicação para os profissionais onde eles se cadastram com suas especialidades, podendo ser contratados por clientes que necessitam dessas qualidades, clientes que também terão um cadastro e poderão trocar mensagens com os profissionais, proporcionado um respaldo para os prestadores que prestam um bom serviço.
 
@@ -40,11 +52,7 @@ ADMINISTRADOR
 - Bloqueio/Desbloqueio de Usuário
 - Bloqueio/Desbloqueio de Prestador
 
-## 4. Solução Tecnológica Escolhida
-
-O sistema foi desenvolvido para a plataforma web utilizando a linguagem JAVA com o auxílio do Spring Framework, com integração a um banco de dados MySQL para armazenar todo o fluxo de dados, utilizando também o padrão API Rest para a integração das tecnologias.
-
-## Diagramas
+## 4. <a name="4">Diagramas</a>
 ### 4.1. Diagrama de Caso de Uso
 ![Caso de Uso](https://github.com/leandrogrego/ServiceAppWeb/blob/main/Diagrams/Caso_de_Uso.ucd.jpg?raw=true)
  
@@ -54,9 +62,9 @@ O sistema foi desenvolvido para a plataforma web utilizando a linguagem JAVA com
 ### 4.3. Diagrama de Atividade
 ![Atividades](https://github.com/leandrogrego/ServiceAppWeb/blob/main/Diagrams/Atividade.acd.jpg?raw=true)
 
-## 5. Requisitos do Sistema
+## 5. <a name="5">Requisitos do Sistema</a>
 
-### 5.1.	Requisitos Funcionais
+### 5.1. Requisitos Funcionais
 
 - RF001 – CRUD dos Clientes/Prestadores;
 - RF002 – CRUD dos Administradores;
@@ -70,7 +78,7 @@ O sistema foi desenvolvido para a plataforma web utilizando a linguagem JAVA com
 - RF010 – Permitir que o Administrador bloqueie e desbloqueie os usuários;
 - RF010 – Permitir que o Administrador cadastre outros administradores.
 
-### 5.2.	Requisitos Não Funcionais
+### 5.2. Requisitos Não Funcionais
 - NF001 – O sistema utilizará Interface Web/HTML;
 - NF002 – O sistema utilizará geolocalização.
 - NF003 – O sistema utilizará o padrão API Rest;
@@ -78,8 +86,18 @@ O sistema foi desenvolvido para a plataforma web utilizando a linguagem JAVA com
 - NF005 – O sistema utilizará as tecnologias Java, com Spring Framework;
 - NF006 – O sistema será compatível com sistemas Windows e Android.
 
-## 6. Login via Redes Sociais
+## 6. <a name="6">Login via Redes Sociais</a>
+o Acesso ao ServiceApp é realizado por meio de login em redes sociais, o que facilita muito a utilização uma vez que dispensa a criação de cadastro e torna a validação de perfis muito mais segura.
+
 ![Logo](https://github.com/leandrogrego/ServiceAppWeb/blob/main/Diagrams/SocialLogin.png?raw=true)
 
-## 6. Telas da Aplicação
+## 7. <a name="7">Telas da Aplicação</a>
 ![Telas](https://github.com/leandrogrego/ServiceAppWeb/blob/main/Diagrams/Telas%20da%20Aplica%C3%A7%C3%A3o.png?raw=true)
+
+## 8. <a name="8">Solução Tecnológica Escolhida</a>
+
+O sistema foi desenvolvido para a plataforma web utilizando a linguagem JAVA com o auxílio do Spring Framework, com integração a um banco de dados MySQL para armazenar todo o fluxo de dados, utilizando também o padrão API Rest para a integração das tecnologias.
+![Tecnologias Utlizadas](https://github.com/leandrogrego/ServiceAppWeb/blob/main/Diagrams/Tecnologias.png?raw=true)
+
+# 9. <a name="9">Esperimente</a>
+[https://www.serviceapp.net.br](https://www.serviceapp.net.br)
