@@ -15,11 +15,11 @@ O sistema ServiceApp Web disponibiliza uma aplicação para os profissionais ond
 ### 3.1. Abrangência
 O sistema abrange profissionais das mais diversas áreas, desde diplomados a pessoas com trabalhos informais, está aberto a qualquer um que queira praticar uma atividade remunerada de forma autônoma e que atenda aos requisitos de alguma especialidade.
 
-###3.2. Papel dos Atores
+### 3.2. Papel dos Atores
 Atores são pessoas, equipamentos ou outros sistemas que interagem como sistema em questão, enviando ou recebendo mensagens.
 Abaixo estão descritos de forma resumida o papel dos atores do ServiceApp Web.
 
-####3.2.1.	Descrição dos Papeis
+#### 3.2.1.	Descrição dos Papeis
 **Atores**
 **- Descrição**
 
@@ -54,4 +54,32 @@ O sistema foi desenvolvido para a plataforma web utilizando a linguagem JAVA com
 ### 4.3. Diagrama de Atividade
 ![Atividades](https://github.com/leandrogrego/ServiceAppWeb/blob/main/Diagrams/Atividade.acd.jpg?raw=true)
 
+## 5. Requisitos do Sistema
 
+### 5.1.	Requisitos Funcionais
+
+- RF001 – CRUD dos Clientes/Prestadores;
+- RF002 – CRUD dos Administradores;
+- RF003 – Disponibilizar descrição de serviços;
+- RF004 – Disponibilizar lista de profissionais;
+- RF005 – Permitir a autenticação por meio de login;
+- RF006 – Permitir a avaliação do profissional pelo cliente;
+- RF007 – Permitir troca de mensagens entre profissional e cliente;
+- RF008 – Permitir que o Profissional selecione os serviços que deseja prestar;
+- RF009 – Permitir que o Administrador cadastre os serviços;
+- RF010 – Permitir que o Administrador bloqueie e desbloqueie os usuários;
+- RF010 – Permitir que o Administrador cadastre outros administradores.
+
+### 5.2.	Requisitos Não Funcionais
+- NF001 – O sistema utilizará Interface Web/HTML;
+- NF002 – O sistema utilizará geolocalização.
+- NF003 – O sistema utilizará o padrão API Rest;
+- RF004 – Comunicação será através do banco de dados MySql via SGBD;
+- NF005 – O sistema utilizará as tecnologias Java, com Spring Framework;
+- NF006 – O sistema será compatível com sistemas Windows e Android.
+
+## 6. Login via Redes Sociais
+![Logo](https://github.com/leandrogrego/ServiceAppWeb/blob/main/Diagrams/SocialLogin.png?raw=true)
+
+## 6. Telas da Aplicação
+![Telas](https://github.com/leandrogrego/ServiceAppWeb/blob/main/Diagrams/Telas%20da%20Aplica%C3%A7%C3%A3o.png?raw=true)
