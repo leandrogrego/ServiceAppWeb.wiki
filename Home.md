@@ -1,4 +1,4 @@
-# Bem Vindo ao Wiki ServiceAppWeb!
+# Bem Vindo ao Wiki ServiceApp Web!
 
 ## Tabela de Conteúdos
 1. [O que é](#1)
@@ -8,8 +8,9 @@
 5. [Requisitos do Sistema](#5)
 6. [Login via Redes Sociais](#6)
 7. [Telas da Aplicação](#7)
-7. [Solução Tecnológica Escolhida](#8)
-7. [SEsperimente](#9)
+8. [Solução Tecnológica Escolhida](#8)
+9. [Procedimentos de instalação](#9)
+10. [Esperimente](#10)
 
 
 ## 1. <a name="1">O que é</a>:
@@ -99,5 +100,16 @@ o Acesso ao ServiceApp é realizado por meio de login em redes sociais, o que fa
 O sistema foi desenvolvido para a plataforma web utilizando a linguagem JAVA com o auxílio do Spring Framework, com integração a um banco de dados MySQL para armazenar todo o fluxo de dados, utilizando também o padrão API Rest para a integração das tecnologias.
 ![Tecnologias Utlizadas](https://github.com/leandrogrego/ServiceAppWeb/blob/main/Diagrams/Tecnologias.png?raw=true)
 
-# 9. <a name="9">Esperimente</a>
-[https://www.serviceapp.net.br](https://www.serviceapp.net.br)
+## 9. <a name="9">Procedimentos de instalação 
+
+1. instalar e configurar MySQL Server
+2. instlar Apache/Tomcat 9.0;
+3. instalar gradlw versão 6.7;
+4. configurar variáveis de ambiente;
+5. copiar arquivos do projeto para o servidor;
+6. acessar o prompt de comandos;
+7. acessar pasta do projeto;
+8. executar comando gradlw bootRuns.
+
+## 10. <a name="10">Esperimente</a>
+### [https://www.serviceapp.net.br](https://www.serviceapp.net.br)
