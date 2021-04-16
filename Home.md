@@ -1,4 +1,4 @@
-# Bem Vindo ao Wiki ServiceApp Web!
+# Bem Vindo ao Wiki ServiceAppWeb!
 
 ## Tabela de Conteúdos
 1. [O que é](#1)
@@ -93,7 +93,14 @@ o Acesso ao ServiceApp é realizado por meio de login em redes sociais, o que fa
 ![Logo](https://github.com/leandrogrego/ServiceAppWeb/blob/main/Diagrams/SocialLogin.png?raw=true)
 
 ## 7. <a name="7">Telas da Aplicação</a>
-![Telas](https://github.com/leandrogrego/ServiceAppWeb/blob/main/Diagrams/Telas%20da%20Aplica%C3%A7%C3%A3o.png?raw=true)
+![Telas 1](https://github.com/leandrogrego/ServiceAppWeb/blob/main/screenshots/1.png?raw=true)
+![Telas 2](https://github.com/leandrogrego/ServiceAppWeb/blob/main/screenshots/2.png?raw=true)
+![Telas 3](https://github.com/leandrogrego/ServiceAppWeb/blob/main/screenshots/3.png?raw=true)
+![Telas 4](https://github.com/leandrogrego/ServiceAppWeb/blob/main/screenshots/4.png?raw=true)
+![Telas 5](https://github.com/leandrogrego/ServiceAppWeb/blob/main/screenshots/5.png?raw=true)
+![Telas 6](https://github.com/leandrogrego/ServiceAppWeb/blob/main/screenshots/6.png?raw=true)
+![Telas 7](https://github.com/leandrogrego/ServiceAppWeb/blob/main/screenshots/7.png?raw=true)
+![Telas 8](https://github.com/leandrogrego/ServiceAppWeb/blob/main/screenshots/8.png?raw=true)
 
 ## 8. <a name="8">Solução Tecnológica Escolhida</a>
 
